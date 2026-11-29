@@ -195,7 +195,7 @@ end
 
 builtin.alias = function(what, ...)
     if not what then
-        print("Usage: alias  [command] [arguments...]")
+        print("Usage: alias <alias> [command] [arguments...]")
         return
     end
     alias[what] = {...}
@@ -203,7 +203,7 @@ end
 
 builtin.unalias = function(what)
     if not what then
-        print("Usage: unalias ")
+        print("Usage: unalias <alias>")
         return
     end
     alias[what] = nil
